@@ -1,0 +1,11 @@
+title: Mochiyen | Cybersecurity Write-ups
+description: Cybersecurity research, penetration testing, vulnerability analysis and technical write-ups.
+author: Mochiyen
+
+theme: minima
+
+markdown: kramdown
+permalink: /:categories/:title/
+
+header_pages:
+  - about.md
