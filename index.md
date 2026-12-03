@@ -3,15 +3,20 @@ layout: default
 title: Home
 ---
 
-# Welcome to My Cybersecurity Blog
+<h1>Welcome to My Cybersecurity Blog</h1>
 
-**Welcome to my personal cybersecurity research platform.**
+<p class="intro-text">
+  Welcome to my personal cybersecurity research platform.
+</p>
 
-**Here, I document my penetration testing experiences, vulnerability research, CTF challenges and technical tutorials.**
+<p class="intro-text">
+  Here, I document my penetration testing experiences,
+  vulnerability research, CTF challenges and technical tutorials.
+</p>
 
----
+<hr>
 
-## Latest Write-ups
+<h2>Latest Write-ups</h2>
 
 <section id="writeups"></section>
 
