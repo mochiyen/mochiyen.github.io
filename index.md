@@ -5,9 +5,9 @@ title: Home
 
 # Welcome to My Cybersecurity Blog
 
-Welcome to my personal cybersecurity research platform.
+**Welcome to my personal cybersecurity research platform.**
 
-Here, I document my penetration testing experiences, vulnerability research, CTF challenges and technical tutorials.
+**Here, I document my penetration testing experiences, vulnerability research, CTF challenges and technical tutorials.**
 
 ---
 
