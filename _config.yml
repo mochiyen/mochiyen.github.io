@@ -6,6 +6,3 @@ theme: minima
 
 markdown: kramdown
 permalink: /:categories/:title/
-
-header_pages:
-  - about.md
