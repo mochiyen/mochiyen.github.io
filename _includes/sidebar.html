@@ -1,37 +1,42 @@
-<aside class="sidebar">
-  <div class="sidebar-brand">
-    <div class="brand-icon">M</div>
-    <h2>MOCHIYEN</h2>
-    <p>CYBERSECURITY RESEARCH</p>
+<button class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false">
+  ☰
+</button>
+
+<button class="sidebar-overlay"
+        id="sidebarOverlay"
+        aria-label="Close navigation menu"
+        tabindex="-1">
+</button>
+
+<aside class="sidebar" id="sidebar">
+
+  <div class="sidebar-top">
+    <div class="sidebar-brand">
+      <div class="brand-icon">M</div>
+      <h2>MOCHIYEN</h2>
+      <p>CYBERSECURITY RESEARCH</p>
+    </div>
+
+    <button class="menu-close"
+            id="menuClose"
+            aria-label="Close navigation menu">
+      ×
+    </button>
   </div>
 
   <div class="sidebar-section">
     <span class="sidebar-label">MAIN MENU</span>
 
     <nav class="sidebar-nav">
-      <a href="{{ '/' | relative_url }}">
-        <span>⌂</span> Home
-      </a>
-
-      <a href="{{ '/about/' | relative_url }}">
-        <span>◉</span> About Me
-      </a>
-
-      <a href="{{ '/#writeups' | relative_url }}">
-        <span>▤</span> All Write-ups
-      </a>
-
-      <a href="{{ '/#vulnerability' | relative_url }}">
-        <span>⌘</span> Vulnerability Research
-      </a>
-
-      <a href="{{ '/#ctf' | relative_url }}">
-        <span>⚑</span> CTF Write-ups
-      </a>
-
-      <a href="{{ '/#tools' | relative_url }}">
-        <span>⌁</span> Tools & Tutorials
-      </a>
+      <a href="{{ '/' | relative_url }}">⌂ Home</a>
+      <a href="{{ '/about/' | relative_url }}">◉ About Me</a>
+      <a href="{{ '/#writeups' | relative_url }}">▤ All Write-ups</a>
+      <a href="{{ '/#vulnerability' | relative_url }}">⌘ Vulnerability Research</a>
+      <a href="{{ '/#ctf' | relative_url }}">⚑ CTF Write-ups</a>
+      <a href="{{ '/#tools' | relative_url }}">⌁ Tools & Tutorials</a>
     </nav>
   </div>
 
@@ -41,12 +46,12 @@
     <nav class="sidebar-nav">
       <a href="https://github.com/mochiyen"
          target="_blank" rel="noopener noreferrer">
-        <span>⌘</span> GitHub ↗
+        GitHub ↗
       </a>
 
       <a href="https://www.linkedin.com/"
          target="_blank" rel="noopener noreferrer">
-        <span>in</span> LinkedIn ↗
+        LinkedIn ↗
       </a>
     </nav>
   </div>
@@ -54,6 +59,8 @@
   <div class="sidebar-footer">
     <span class="status-dot"></span>
     Available for learning & research
+
     <p>© {{ site.time | date: "%Y" }} Mochiyen</p>
   </div>
+
 </aside>
