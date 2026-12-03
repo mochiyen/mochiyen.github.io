@@ -37,5 +37,40 @@
     </footer>
   </main>
 
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const menuClose = document.getElementById("menuClose");
+    const sidebar = document.getElementById("sidebar");
+    const overlay = document.getElementById("sidebarOverlay");
+
+    function openMenu() {
+      sidebar.classList.add("active");
+      overlay.classList.add("active");
+      menuToggle.setAttribute("aria-expanded", "true");
+      document.body.classList.add("menu-open");
+    }
+
+    function closeMenu() {
+      sidebar.classList.remove("active");
+      overlay.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
+      document.body.classList.remove("menu-open");
+    }
+
+    menuToggle.addEventListener("click", openMenu);
+    menuClose.addEventListener("click", closeMenu);
+    overlay.addEventListener("click", closeMenu);
+
+    document.addEventListener("keydown", function(event) {
+      if (event.key === "Escape") {
+        closeMenu();
+      }
+    });
+
+    sidebar.querySelectorAll("a").forEach(function(link) {
+      link.addEventListener("click", closeMenu);
+    });
+  </script>
+
 </body>
 </html>
