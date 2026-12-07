@@ -24,7 +24,7 @@ I started by inspecting the image URL associated with my account. After identify
 `/upload/images/`
 
 ![Image URL Inspection](/assets/images/posts/2026-12-03-file-upload-rce/poc_01.png)
-*Figure 1: Inspecting the image URL and identifying the upload directory.*
+
 
 To my surprise, the directory was accessible without authentication. This exposed the location where student images were stored and gave me an opportunity to investigate how the upload functionality worked.
 
@@ -34,10 +34,10 @@ Next, I attempted to upload a PHP file to determine whether the application prop
 
 
 ![Image URL Inspection](/assets/images/posts/2026-12-03-file-upload-rce/poc_02.png)
-*Figure 2: Inspecting the image URL and identifying the upload directory.*
+
 
 ![Image URL Inspection](/assets/images/posts/2026-12-03-file-upload-rce/poc_03.png)
-*Figure 3: Inspecting the image URL and identifying the upload directory.*
+
 
 The application returned the following response:
 
@@ -82,7 +82,7 @@ The test was successful, and I obtained command execution under the following Wi
 `NT AUTHORITY\IUSR`
 
 ![Image URL Inspection](/assets/images/posts/2026-12-03-file-upload-rce/poc_04.png)
-*Figure 4: Inspecting the image URL and identifying the upload directory.*
+
 
 This confirmed that the issue was not merely an unrestricted file upload. The application allowed an uploaded PHP file to be executed by the web server, resulting in remote code execution.
 
@@ -130,10 +130,8 @@ The following security improvements should be implemented:
 
 ### A Little Takeaway
 
-I also had a similar experience during a penetration testing engagement for a client, where the application returned an error message indicating that the file upload had failed. 
+Well, looks like I've just found myself another playground to experiment with. HAHAHA!
 
-In this case, the application returned a `406 Not Acceptable` response with a *Failed to upload* message. At first, it looked like the upload had been rejected. However, another part of the response indicated that the file had actually been saved on the server.
+Who needs to pay for another lab when you accidentally discover something like this? Looks like my unlimited OSCP practice lab is ready. 😂
 
-This was a good reminder that an error message does not always tell the full story. Sometimes, an operation may have already been completed even though the application reports a failure.
-
-**So, whenever you encounter an error during security testing, don't immediately assume the operation failed. Verify what actually happened on the server before drawing a conclusion.**
+Time to explore, break things, and learn something new!
