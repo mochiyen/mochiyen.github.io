@@ -1,3 +1,4 @@
+
 <button class="menu-toggle"
         id="menuToggle"
         aria-label="Open navigation menu"
@@ -16,8 +17,8 @@
   <div class="sidebar-top">
     <div class="sidebar-brand">
       <div class="brand-icon">M</div>
-      <h2>MOCHIYEN</h2>
-      <p>CYBERSECURITY RESEARCH</p>
+      <h2>Hensem boi</h2>
+      <p>Skrip Kidis</p>
     </div>
 
     <button class="menu-close"
@@ -32,27 +33,29 @@
 
     <nav class="sidebar-nav">
       <a href="{{ '/' | relative_url }}">⌂ Home</a>
-      <a href="{{ '/about/' | relative_url }}">◉ About Me</a>
-      <a href="{{ '/#writeups' | relative_url }}">▤ All Write-ups</a>
-      <a href="{{ '/#vulnerability' | relative_url }}">⌘ Vulnerability Research</a>
-      <a href="{{ '/#ctf' | relative_url }}">⚑ CTF Write-ups</a>
-      <a href="{{ '/#tools' | relative_url }}">⌁ Tools & Tutorials</a>
-    </nav>
-  </div>
 
-  <div class="sidebar-section">
-    <span class="sidebar-label">CONNECT</span>
+      <div class="sidebar-dropdown">
+        <button class="sidebar-dropdown-toggle"
+                id="postsToggle"
+                aria-expanded="false">
+          <span>▤ Posts</span>
+          <span class="dropdown-arrow">⌄</span>
+        </button>
 
-    <nav class="sidebar-nav">
-      <a href="https://github.com/mochiyen"
-         target="_blank" rel="noopener noreferrer">
-        GitHub ↗
-      </a>
+        <div class="sidebar-submenu" id="postsSubmenu">
+          {% assign latest_post = site.posts.first %}
 
-      <a href="https://www.linkedin.com/"
-         target="_blank" rel="noopener noreferrer">
-        LinkedIn ↗
-      </a>
+          {% if latest_post %}
+            <a href="{{ latest_post.url | relative_url }}">
+              {{ latest_post.title }}
+            </a>
+          {% endif %}
+
+          <a href="{{ '/#posts' | relative_url }}">
+            View All Posts →
+          </a>
+        </div>
+      </div>
     </nav>
   </div>
 
