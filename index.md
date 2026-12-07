@@ -3,17 +3,27 @@ layout: default
 title: Home
 ---
 
-# Welcome to My Cybersecurity Blog
+# Welcome to My Site
 
-Welcome to my personal cybersecurity research platform.
+Hey! Welcome to my little corner of the internet.
 
-Here, I document my penetration testing experiences, vulnerability research, CTF challenges and technical tutorials.
+This is just a place where I share things I've learned, things I've tried, and random stuff I've explored along the way. Nothing too fancy — just personal notes and documentation.
+
+Some of the things you'll find here:
+
+- **Pentesting Notes** – Interesting findings, testing methodologies and things I come across during security assessments.
+- **Vulnerability Research** – Exploring vulnerabilities, understanding how they work and documenting my findings.
+- **CTF Write-ups** – Challenges I've completed, techniques I've learned and walkthroughs.
+- **Tools & Tutorials** – Notes about tools, scripts, commands and useful techniques.
+- **Random Tech Stuff** – Anything else I find interesting enough to document.
+
+I'm still learning, so don't expect everything here to be perfect. I just enjoy exploring, learning and sharing what I find.
+
+Feel free to explore!
 
 ---
 
 ## Latest Write-ups
-
-<section id="writeups"></section>
 
 {% for post in site.posts limit:10 %}
 
@@ -29,18 +39,16 @@ Here, I document my penetration testing experiences, vulnerability research, CTF
 
 ## Vulnerability Research
 
-<section id="vulnerability"></section>
-
-Explore my web application and API security research, vulnerability analysis and penetration testing findings.
+A collection of vulnerability explorations, security testing notes, proof of concepts and technical findings.
 
 ## CTF Write-ups
 
-<section id="ctf"></section>
-
-Capture The Flag challenges, exploitation techniques and walkthroughs.
+Notes and walkthroughs from CTF challenges, including enumeration, exploitation and privilege escalation.
 
 ## Tools & Tutorials
 
-<section id="tools"></section>
+Useful commands, scripts, tools and step-by-step technical guides.
 
-Technical guides, security tools and penetration testing tutorials.
+## Random Notes
+
+Other technical notes, experiments and things worth keeping for future reference.
