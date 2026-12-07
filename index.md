@@ -21,3 +21,5 @@ Some of the things you'll find here:
 ### [{{ post.title }}]({{ post.url | relative_url }})
 
 {{ post.date | date: "%d %B %Y" }}
+
+{% endfor %}
