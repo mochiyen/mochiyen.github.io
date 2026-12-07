@@ -324,3 +324,19 @@ pre code {
   }
 
 }
+
+/* FORCE ALL CODE TEXT TO BE PURE WHITE */
+.highlight,
+.highlight pre,
+.highlight code,
+.highlight span,
+.highlight .k,  /* keyword */
+.highlight .nt, /* name tag */
+.highlight .s,  /* string */
+.highlight .na, /* name attribute */
+.highlight .nb, /* name builtin */
+.highlight .nc, /* name class */
+.highlight .nf, /* name function */
+.highlight .o   /* operator */ {
+  color: #ffffff !important;
+}
