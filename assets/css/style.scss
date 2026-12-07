@@ -251,18 +251,47 @@ body.menu-open {
   color: var(--green);
 }
 
-.main-content pre {
-  padding: 18px;
-  overflow-x: auto;
-  background: #111827;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-}
-
 .main-content img {
   max-width: 100%;
   height: auto;
   border-radius: 8px;
+}
+
+/* CODE BLOCKS - OVERRIDING MINIMA DEFAULTS */
+/* This forces the white background to be dark */
+
+pre, 
+code {
+  background-color: var(--panel) !important; 
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 6px;
+}
+
+/* Inline code styling (e.g., `like this`) */
+code {
+  padding: 2px 6px;
+  font-size: 0.9em;
+}
+
+/* Block code styling (the large boxes) */
+pre {
+  padding: 18px;
+  overflow-x: auto;
+}
+
+pre code {
+  padding: 0;
+  border: none !important; 
+  background-color: transparent !important;
+}
+
+/* Force syntax highlighting colors to be readable on dark backgrounds */
+.highlight, 
+.highlight pre, 
+.highlight code {
+  color: var(--text) !important;
+  background: var(--panel) !important;
 }
 
 /* FOOTER */
