@@ -340,3 +340,35 @@ pre code {
 .highlight .o   /* operator */ {
   color: #ffffff !important;
 }
+
+/* SIDEBAR DROPDOWN BUTTON FIX */
+
+/* Target the specific button and strip browser defaults */
+.sidebar-dropdown-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px; /* Matches your .sidebar-nav a padding */
+  background: transparent !important; /* Forces it to be see-through */
+  border: none !important; /* Removes the ugly border */
+  color: var(--muted); /* Text color matches your links */
+  font-family: inherit;
+  font-size: 13px;
+  border-radius: 7px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Make it highlight just like your links when hovered */
+.sidebar-dropdown-toggle:hover {
+  background: var(--panel) !important;
+  color: var(--green);
+}
+
+/* Optional: Rotate arrow when open (if you have JS for this) */
+.sidebar-dropdown-toggle[aria-expanded="true"] .dropdown-arrow {
+  transform: rotate(180deg);
+  display: inline-block;
+}
