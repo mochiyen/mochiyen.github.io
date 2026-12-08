@@ -1,3 +1,3 @@
-# My Cybersecurity Portfolio
+# My Portfolio
 
-Personal blog for cybersecurity research and technical write-ups.
+Personal blog for random things.
